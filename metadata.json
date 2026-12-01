@@ -1,0 +1,6 @@
+{
+  "name": "JAIORA",
+  "description": "JAIORA — Discover More. Shop Better. A modern full-stack multi-vendor e-commerce marketplace built for India with customer shopping, seller hub, support ticketing, and admin governance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
